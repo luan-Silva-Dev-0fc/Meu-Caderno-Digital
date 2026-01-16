@@ -1,40 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# 💠 Meu Caderno Digital | Kernel Note System
 
-## Getting Started
+![Status do Projeto](https://img.shields.io/badge/Status-Educacional-cyan?style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Database-Firebase-orange?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Framework-Next.js-black?style=for-the-badge)
 
-First, run the development server:
+O **Meu Caderno Digital** é uma interface de gestão de notas e fragmentos de código desenvolvida com estética hacker/futurista. O projeto foca na experiência do utilizador (UX) e na integração simplificada com base de dados NoSQL.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ⚠️ AVISO DE SEGURANÇA E PRIVACIDADE
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+> [!CAUTION]
+> **PROJETO PARA FINS EDUCACIONAIS E TEMPORÁRIOS**
+> 
+> * **Base de Dados Pública:** As regras do Firebase Firestore foram configuradas para acesso simplificado, tornando a base de dados tecnicamente pública para facilitar a conexão de estudo.
+> * **Sem Dados Sensíveis:** Este projeto **NÃO** deve ser utilizado para armazenar senhas reais, dados bancários ou informações pessoais privadas.
+> * **Práticas de API:** O código propositadamente não utiliza camadas de segurança complexas ou variáveis de ambiente restritivas no cliente, visando apenas o estudo da lógica de programação.
+> * **Exclusão de Dados:** Por ser um ambiente de teste, os dados podem ser limpos ou o projeto desativado sem aviso prévio.
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+---
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## 🚀 Funcionalidades
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* **Autenticação por ID:** Sistema de login que gera um ID Numérico único via `Date.now()` para cada novo utilizador.
+* **Editor de Código:** Suporte a múltiplas linguagens com realce de sintaxe profissional (Syntax Highlighting).
+* **Bloco de Notas:** Modo alternativo para anotações rápidas em texto puro.
+* **Interface Glassmorphism:** Fundo dinâmico via CDN, efeitos de desfoque e animações de alta performance com `Framer Motion`.
+* **CRUD Completo:** Criar, ler, editar e eliminar registos diretamente no Firebase.
 
-## Learn More
+## 🛠️ Tecnologias
 
-To learn more about Next.js, take a look at the following resources:
+* **Front-end:** Next.js (React)
+* **Estilização:** Tailwind CSS (Interface responsiva e moderna)
+* **Base de Dados:** Firebase Firestore (Tempo real)
+* **Ícones e Imagens:** Flaticon, DevIcon e Unsplash (via CDN)
+* **Animações:** Framer Motion
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+## ⚙️ Instalação
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Se deseja correr este projeto localmente:
 
-## Deploy on Vercel
+1.  Clone o repositório:
+    ```bash
+    git clone [https://github.com/seu-usuario/meu-caderno-digital.git](https://github.com/seu-usuario/meu-caderno-digital.git)
+    ```
+2.  Instale as dependências:
+    ```bash
+    npm install
+    ```
+3.  Inicie o servidor local:
+    ```bash
+    npm run dev
+    ```
+4.  Abra [http://localhost:3000](http://localhost:3000) no seu navegador.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+## 📂 Estrutura de Arquivos Principal
+
+* `/pages/index.js` - Interface de Login (Auth Kernel).
+* `/pages/home.js` - Dashboard principal de notas e códigos.
+* `/api/usuarios.js` - Configuração de conexão com o Firebase.
+
+---
+Desenvolvido como parte de um estudo sobre interfaces modernas e integração de dados. 
+**Digital College 2026**
